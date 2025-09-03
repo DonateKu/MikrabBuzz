@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniSocialBuzz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f2f5;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #4a90e2;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    .container {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+    .post {
+      background: white;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .post h3 {
+      margin-top: 0;
+    }
+    .donate-buttons {
+      margin-top: 10px;
+    }
+    .donate-buttons button {
+      padding: 8px 15px;
+      margin-right: 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      color: white;
+      font-weight: bold;
+    }
+    .gopay {
+      background-color: #00b14f;
+    }
+    .dana {
+      background-color: #0055ff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MiniSocialBuzz</h1>
+  </header>
+
+  <div class="container">
+    <div class="post">
+      <h3>Pengguna: Kak Boys</h3>
+      <p>Ini adalah postingan pertama saya di MiniSocialBuzz!</p>
+      <div class="donate-buttons">
+        <button class="gopay" onclick="donate('GoPay')">Donate via GoPay</button>
+        <button class="dana" onclick="donate('Dana')">Donate via Dana</button>
+      </div>
+    </div>
+
+    <div class="post">
+      <h3>Pengguna: Teman</h3>
+      <p>Halo semuanya! Coba donasi ya 😊</p>
+      <div class="donate-buttons">
+        <button class="gopay" onclick="donate('GoPay')">Donate via GoPay</button>
+        <button class="dana" onclick="donate('Dana')">Donate via Dana</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function donate(wallet) {
+      alert(`Terima kasih! Klik lanjut untuk donate via ${wallet}.`);
+      // nanti bisa diganti dengan API resmi e-wallet
+    }
+  </script>
+</body>
+</html>
